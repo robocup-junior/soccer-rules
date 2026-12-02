@@ -81,15 +81,20 @@ or https://robocup-junior.github.io/soccer-rules/master/scoring.html
 _If you would like to start with RoboCupJunior Soccer, please contact the
 organizer of your regional RoboCupJunior competition and ask them about_ <<entry-league>>.
 
-TIP: The Soccer league is planning to increase the team size to 5. {~~As of 2026-04-23
+{~~TIP: The Soccer league is planning to increase the team size to 5. As of 2026-04-23
 it is confirmed that a team size of 4 members will be the maximum amount of allowed team members 
-within one team for the Incheon competition.~>As of 2026 the international 
-competitions can guarentee a team size of 4, but no guarentees can be made for the team size of 5.~~}
-We recommend team size 5 for SuperRegionals and
+within one team for the Incheon competition. We recommend team size 5 for SuperRegionals and
 where organizers find it practical also for regional and local competitions.
 Ask the organizers for each tournament you attend what team size they can
 accomodate - tournament organizers are encouraged to adapt rules to fit with
-their situation. Contact information for the world championships is: robocupjunior-soccer [ at \] robocup [ dot \] org
+their situation. Contact information for the world championships is: robocupjunior-soccer [ at \] robocup [ dot \] org ~> 
+TIP: The General Rules set a maximum of 4 members per Soccer team.
+Organizers of SuperRegional, Regional and local competitions may allow
+teams of 5 if they have the space. A team of 5 that qualifies for the
+international competition can take only 4 members there. Ask the organizers
+of each competition what team size they accept. Contact for the
+international competition: robocupjunior-soccer [ at \] robocup [ dot \] org~~}
+
 
 [[general-rules]]
 include::general-rules/general-rules.adoc[]
