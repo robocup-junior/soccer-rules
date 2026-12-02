@@ -281,7 +281,7 @@ neutral spot furthest from the ball, facing its own goal.~>After the penalty tim
 the robot will be placed on the general area of one of its own corners, while not touching the white lines and facing its own goal.~~}
 
 A referee can waive the penalty if the robot was accidentally pushed out of 
-bounds {++or pushed into the ramp++} by an opposing robot. In such a case, 
+bounds {++or pushed into the wedge++} by an opposing robot. In such a case, 
 the referee will call "pushed out" and may slightly push the robot back onto the field.
 
 [[damaged-robots]]
