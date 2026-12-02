@@ -229,7 +229,7 @@ damaged at referee's discretion. (<<damaged-robots>>)
 {~~If an attacking and a defending robot touch each other while at least one of
 them is at least partially inside the penalty area, and at least one of them
 has physical contact with the ball, this may be called "pushing" at the
-referee's discretion.~>NOTE: THIS IMPLEMENTATION COULD CHANGE. PLEASE DO NOT DRAW THIS LINE FOR YOUR FIELD YET. Robot-to-robot or robot-ball-robot contact where the defender reaches the 'pushing'-line is considered pushing.
+referee's discretion.~>Robot-to-robot or robot-ball-robot contact where the defender reaches the 'pushing'-line is considered pushing.
 The 'pushing'-line will be an extra black line drawn within the penalty area. This line will be shown in an updated version 
 of the field specification document.~~} In this case, the ball will be moved to the _furthest
 unoccupied neutral spot_ immediately.
