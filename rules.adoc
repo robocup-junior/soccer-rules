@@ -167,7 +167,7 @@ immediately. Any robots that are started early will be removed
 by the referee from the field and deemed damaged.
 
 Before a kick-off, *all damaged or out-of-bounds robots* are allowed to return to
-the playing field immediately if they are _ready and fully functional_.
+the playing field immediately if they are _ready and fully functional_, regardless of how long they have been off the field.
 
 [[neutral-kickoff]]
 ==== Neutral kick-off
@@ -266,9 +266,9 @@ does not resolve after the return of the out of bounds robot(s) then the referee
 If a robot touches a wall or moves completely into the penalty area it
 will be called for being `*out of bounds*`. When this situation arises, the
 robot is removed from the field for a {++minimum of++} one-minute. 
-There is no time stoppage for the game itself. {~~The robot is
-allowed to return if a kick-off occurs before the penalty has elapsed.~>The robot is
-allowed to return whenever there is a game interruption after the initial one-minute penalty, i.e. kick-off, lack-of-progress, pushing etc.~~}
+There is no time stoppage for the game itself. {++The robot is
+allowed to return whenever there is a game interruption after the initial one-minute penalty, i.e. lack-of-progress, pushing etc.++}
+Furthermore, the robot is allowed to return to the field if a kick-off occurs, even if the minute has not passed. 
 
 The one-minute penalty starts when the robot is removed from play.
 Furthermore, any goal scored by the penalized robot will not be granted.
