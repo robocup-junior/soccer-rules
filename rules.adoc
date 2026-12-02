@@ -716,7 +716,7 @@ All robot kickers will be tested with the tournament ball used in the sub-league
 participate in.
 {++Starting from the 2027 season we want to pilot a change in the kicker power measuring. We have noticed 
 that different fields (or goal posts) give out different results. With some goal posts the posts absorb much 
-of the bounce, with other goal posts the posts make the ball bounce back a lot. 
+of the bounce, with other goal posts the posts make the ball bounce back a lot.++}
 
 We want to try out a vertical kicker test that we feel will be much easier and much more consistent to see the 
 actual kicker power.
@@ -727,4 +727,4 @@ The test is performed as follows:
 2.  Place the ball inside the ball capturing zone.
 3.  Perform a vertical kick into the air.
 4.  The kick power test is passed if the ball height does not exceed 100 cm. 
-    You can measure this by performing the test near a wall with a measuring tape.++}
+    You can measure this by performing the test near a wall with a measuring tape.
