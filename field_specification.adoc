@@ -42,13 +42,13 @@ out-area. The height of the walls is 22 cm. The walls are painted matte black.
 == Goals
 
 The field has two goals, centered on each of the shorter sides of the playing
-field. The goal inner space is 60 cm wide, 10 cm high and 74 mm deep, box
-shaped.
+field. The goal inner space is 60 cm wide, 10 cm high and {~~74 mm~>42 mm (old
+74 mm also acceptable)~~} deep, box shaped.
 
 The goal "posts" are positioned over the white line marking the limits of the
 field.
 
-The interior walls and of each goal are colored matte, one goal yellow and the
+The interior walls and back wall of each goal are colored matte, one goal yellow and the
 other goal blue. It is recommended that the blue be of a brighter shade so that
 it is different enough from the black exterior.
 
