@@ -108,18 +108,25 @@ relying on compass sensors or specific lightning conditions).
 == FIELD DIAGRAMS
 
 [.text-center]
-image:media/SoccerFieldWedgeNoWedge.jpg[image,align=center,width=35.0%]
+image:media/SoccerField_2027_drawing_colour.png[Field drawing,scaledwidth=100%]
 
 [.text-center]
-image:media/SoccerFieldDrawings.png[image,width=18.0%]
+image:media/SoccerField_2027_construction_colour.png[Wall and ramp construction variants,scaledwidth=100%]
+
+{++The drawings are also available as PDF and SVG, in colour and in black and white, in the https://github.com/robocup-junior/soccer-rules/tree/master/media[media folder].++}
 
 == Field CAD models
 
-There are STEP and IGES files available that contain a model of the fields.
+There are {++FreeCAD,++} STEP and IGES files available that contain a model of the fields.
 These are _not authorithative_ and exist mostly for illustration purposes.
 footnote:[they can be found at 
 https://github.com/robocup-junior/soccer-rules/tree/master/media/CAD]
-You can preview the STEP file with https://3dviewer.net/#model=https://raw.githubusercontent.com/robocup-junior/soccer-rules/refs/heads/master/media/CAD/SoccerField_202605.step[Online 3D Viewer]
+
+* {++FreeCAD model, including the drawing sheets: https://github.com/robocup-junior/soccer-rules/raw/master/media/CAD/SoccerField_2027.FCStd[SoccerField_2027.FCStd]++}
+* {++STEP (with colours): https://github.com/robocup-junior/soccer-rules/raw/master/media/CAD/SoccerField_2027.step[SoccerField_2027.step]++}
+* {++IGES: https://github.com/robocup-junior/soccer-rules/raw/master/media/CAD/SoccerField_2027.iges[SoccerField_2027.iges]++}
+
+You can preview the STEP file with https://3dviewer.net/#model=https://raw.githubusercontent.com/robocup-junior/soccer-rules/refs/heads/master/media/CAD/SoccerField_2027.step[Online 3D Viewer]
 
 == Suggestions for getting started with building fields
 
