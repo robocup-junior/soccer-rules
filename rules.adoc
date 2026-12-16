@@ -718,13 +718,13 @@ participate in.
 that different fields (or goal posts) give out different results. With some goal posts the posts absorb much 
 of the bounce, with other goal posts the posts make the ball bounce back a lot.++}
 
-We want to try out a vertical kicker test that we feel will be much easier and much more consistent to see the 
-actual kicker power.
+{++We want to try out a vertical kicker test that we feel will be much easier and much more consistent to see the 
+actual kicker power.++}
 
 The test is performed as follows:
 
-1.  Place the robot on its back with the kicker facing up.
-2.  Place the ball inside the ball capturing zone.
-3.  Perform a vertical kick into the air.
-4.  The kick power test is passed if the ball height does not exceed 100 cm. 
-    You can measure this by performing the test near a wall with a measuring tape.
+1.  {++Place the robot on its back with the kicker facing up.++}
+2.  {++Place the ball inside the ball capturing zone.++}
+3.  {++Perform a vertical kick into the air.++}
+4.  {++The kick power test is passed if the ball height does not exceed 100 cm. 
+    You can measure this by performing the test near a wall with a measuring tape.++}
