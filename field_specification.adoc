@@ -218,7 +218,7 @@ After considering all of the above compromises and gathering all of the needed i
 
 ==== Building the baseboard and the wedges
 The first item in the list is the bottom of the field, the base board. As mentioned in the BOM, you can get a standard 6ft x 4ft piece of board and use that as the base without cutting it. Lay the base on a flat surface preferably a table. Put your wedges on the correct side of the table (wedges should push the ball inside the field) and use a nail gun or screws to hold the wedges in place. You don't need to make them too tight in place because carpet will cover them up and the wall will keep them in place. Do not forget that you are not going to have a wedge behind the goals, so cut the wedges according to the BOM to have the right length. +
-The hardest part is making the wedges themselves, as the ratio of base to height is 10 to 1. You can ask a wood working shop to create that for you, as it needs special machinery to cut such a low angle. +
+The hardest part is making the wedges themselves, as the ratio of base to height is 5 to 1. You can ask a wood working shop to create that for you, as it needs special machinery to cut such a low angle. +
 
 If you want to use aluminum brackets to make the field sturdier, now is the time to do it. Put the brackets under the base and use a small piece of wood with the same thickness as your walls as the guide. Screw the brackets to the base board and the wedges. We only recommend using the brackets if you are going to assemble and disassemble the field very often. Otherwise, you are not going to need such a structure at all.
 
