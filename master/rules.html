@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="generator" content="Asciidoctor 2.0.26">
 <meta name="author" content="2026-12-16">
-<title>RoboCupJunior Soccer Rules Draft 2027</title>
+<title>RoboCupJunior Soccer Rules 2027</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic%7CNoto+Serif:400,400italic,700,700italic%7CDroid+Sans+Mono:400,700">
 <style>
 /*! Asciidoctor default stylesheet | MIT License | https://asciidoctor.org */
@@ -434,50 +434,10 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 #footer-text{color:rgba(0,0,0,.6);font-size:.9em}}
 @media amzn-kf8{#header,#content,#footnotes,#footer{padding:0}}
 </style>
-<!--
-  Draft marking for the HTML rules. Asciidoctor only injects this file when
-  built with `-a docinfo=shared`, which .ci/adoc-to-tex.sh does for draft
-  builds (see .ci/draft.sh).
--->
-<style>
-:root { --draft-bar: 2.5rem; }
-html { scroll-padding-top: calc(var(--draft-bar) + .5rem); }
-body { padding-top: var(--draft-bar); }
-#toc.toc2 { top: var(--draft-bar) !important; height: calc(100% - var(--draft-bar)) !important; }
-
-.draft-bar {
-  position: fixed; inset: 0 0 auto 0; height: var(--draft-bar); z-index: 10000;
-  display: flex; align-items: center; justify-content: center; gap: .6em; padding: 0 1rem;
-  background: #b3261e; color: #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, .25);
-  font: 600 .95rem/1.2 "Open Sans", "DejaVu Sans", sans-serif;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
-.draft-bar strong { letter-spacing: .12em; background: #fff; color: #b3261e; padding: .1em .45em; border-radius: 3px; }
-.draft-bar a { color: #fff; text-decoration: underline; }
-
-/* Large diagonal watermark, mirroring the draftwatermark package in the PDF.
-   Offsets use rem: em would resolve against the watermark's own font size. */
-body::after {
-  content: "DRAFT"; position: fixed; top: 50%; left: 50%;
-  transform: translate(-50%, -50%) rotate(-55deg);
-  font: 700 min(26vw, 40vh)/1 "Open Sans", "DejaVu Sans", sans-serif; letter-spacing: .05em;
-  color: rgba(200, 0, 0, .08); white-space: nowrap; pointer-events: none; z-index: 9999;
-}
-@media (min-width: 768px) { body.toc2::after { left: calc(50% + 7.5rem); } }
-@media (min-width: 1280px) { body.toc2::after { left: calc(50% + 10rem); } }
-
-@media (max-width: 600px) { .draft-bar .long { display: none; } }
-@media print {
-  body { padding-top: 0; }
-  body::after { left: 50% !important; }
-  .draft-bar { position: static; box-shadow: none; }
-  .draft-bar, body::after { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-}
-</style>
 </head>
 <body class="article toc2 toc-left">
 <div id="header">
-<h1>RoboCupJunior Soccer Rules Draft 2027</h1>
+<h1>RoboCupJunior Soccer Rules 2027</h1>
 <div class="details">
 <span id="author" class="author">2026-12-16</span><br>
 </div>
@@ -559,7 +519,7 @@ body::after {
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
 <script src="https://hypothes.is/embed.js" async></script>
 <div class="paragraph">
-<p>These are the Soccer rules for RoboCupJunior Draft 2027. They are released
+<p>These are the Soccer rules for RoboCupJunior 2027. They are released
 by the RoboCupJunior Soccer League Committee. The English version of these
 rules has priority over any translations.</p>
 </div>
@@ -1127,6 +1087,21 @@ any time) aim to improve gameplay.</p>
 </li>
 <li>
 <p><a href="#addition-10">Added "Starting from the 2027 season we want to pilot a change in the kicker power measuring. We have noticed  that different fields (or goal posts) give out different results. With some goal posts the posts absorb much  of the bounce, with other goal posts the posts make the ball bounce back a lot."</a></p>
+</li>
+<li>
+<p><a href="#addition-11">Added "We want to try out a vertical kicker test that we feel will be much easier and much more consistent to see the  actual kicker power."</a></p>
+</li>
+<li>
+<p><a href="#addition-12">Added "Place the robot on its back with the kicker facing up."</a></p>
+</li>
+<li>
+<p><a href="#addition-13">Added "Place the ball inside the ball capturing zone."</a></p>
+</li>
+<li>
+<p><a href="#addition-14">Added "Perform a vertical kick into the air."</a></p>
+</li>
+<li>
+<p><a href="#addition-15">Added "The kick power test is passed if the ball height does not exceed 100 cm.      You can measure this by performing the test near a wall with a measuring tape."</a></p>
 </li>
 <li>
 <p><a href="#substitution-1">Changed "TIP: The Soccer league is planning to increase the team size to 5. As of 2026-04-23 it is confirmed that a team size of 4 members will be the maximum amount of allowed team members  within one team for the Incheon competition. We recommend team size 5 for SuperRegionals and where organizers find it practical also for regional and local competitions. Ask the organizers for each tournament you attend what team size they can accomodate - tournament organizers are encouraged to adapt rules to fit with their situation. Contact information for the world championships is: robocupjunior-soccer [ at \] robocup [ dot \] org " to "  TIP: The General Rules set a maximum of 4 members per Soccer team. Organizers of SuperRegional, Regional and local competitions may allow teams of 5 if they have the space. A team of 5 that qualifies for the international competition can take only 4 members there. Ask the organizers of each competition what team size they accept. Contact for the international competition: robocupjunior-soccer [ at \] robocup [ dot \] org"</a></p>
@@ -1905,9 +1880,8 @@ participate in.</p>
 <div id="addition-10" class="paragraph">
 <p><span class="red"><strong>Starting from the 2027 season we want to pilot a change in the kicker power measuring. We have noticed  that different fields (or goal posts) give out different results. With some goal posts the posts absorb much  of the bounce, with other goal posts the posts make the ball bounce back a lot.</strong></span></p>
 </div>
-<div class="paragraph">
-<p>We want to try out a vertical kicker test that we feel will be much easier and much more consistent to see the
-actual kicker power.</p>
+<div id="addition-11" class="paragraph">
+<p><span class="red"><strong>We want to try out a vertical kicker test that we feel will be much easier and much more consistent to see the  actual kicker power.</strong></span></p>
 </div>
 <div class="paragraph">
 <p>The test is performed as follows:</p>
@@ -1915,17 +1889,20 @@ actual kicker power.</p>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Place the robot on its back with the kicker facing up.</p>
+<p><a id="addition-12"></a>
+<span class="red"><strong>Place the robot on its back with the kicker facing up.</strong></span></p>
 </li>
 <li>
-<p>Place the ball inside the ball capturing zone.</p>
+<p><a id="addition-13"></a>
+<span class="red"><strong>Place the ball inside the ball capturing zone.</strong></span></p>
 </li>
 <li>
-<p>Perform a vertical kick into the air.</p>
+<p><a id="addition-14"></a>
+<span class="red"><strong>Perform a vertical kick into the air.</strong></span></p>
 </li>
 <li>
-<p>The kick power test is passed if the ball height does not exceed 100 cm.
-You can measure this by performing the test near a wall with a measuring tape.</p>
+<p><a id="addition-15"></a>
+<span class="red"><strong>The kick power test is passed if the ball height does not exceed 100 cm.      You can measure this by performing the test near a wall with a measuring tape.</strong></span></p>
 </li>
 </ol>
 </div>
@@ -1994,9 +1971,8 @@ You can measure this by performing the test near a wall with a measuring tape.</
 </div>
 <div id="footer">
 <div id="footer-text">
-Last updated 2026-12-16 20:32:12 UTC
+Last updated 2026-12-16 20:33:54 UTC
 </div>
 </div>
-<div class="draft-bar" role="note"><strong>DRAFT</strong><span>These rules are not in effect<span class="long"></span></span></div>
 </body>
 </html>
