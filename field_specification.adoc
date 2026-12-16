@@ -26,7 +26,7 @@ playing field, beyond the white line, there is an outer area
 of 12 cm in width.
 
 The floor near the exterior wall includes a wedge, which is an incline with a
-10 cm base and 2 +/- 1 cm rise for allowing the ball to roll back into play
+10 cm base and 1 cm ±10% rise for allowing the ball to roll back into play
 when it leaves the playing field. Note that the goal should not contain the
 wedge.
 
@@ -42,8 +42,8 @@ out-area. The height of the walls is 22 cm. The walls are painted matte black.
 == Goals
 
 The field has two goals, centered on each of the shorter sides of the playing
-field. The goal inner space is 60 cm wide, 10 cm high and {~~74 mm~>42 mm (old
-74 mm also acceptable)~~} deep, box shaped.
+field. The goal inner space is 60 cm wide, 10 cm high and {~~74 mm~>42 mm
+(existing 74 mm also acceptable)~~} deep, box shaped.
 
 The goal "posts" are positioned over the white line marking the limits of the
 field.
@@ -195,7 +195,7 @@ After considering all of the above compromises and gathering all of the needed i
 
 ==== building the baseboard and the wedges
 The first item in the list is the bottom of the field, the base board. As mentioned in the BOM, you can get a standard 6ft x 4ft piece of board and use that as the base without cutting it. Lay the base on a flat surface preferably a table. Put your wedges on the correct side of the table (wedges should push the ball inside the field) and use a nail gun or screws to hold the wedges in place. You don't need to make them too tight in place because carpet will cover them up and the wall will keep them in place. Do not forget that you are not going to have a wedge behind the goals, so cut the wedges according to the BOM to have the right length. +
- The hardest part is to make the wedges itself, as the ratio of base to height is 5 to 1. You can ask a wood working shop to create that for you, as it needs special machinery to cut such a low angle. +
+ The hardest part is to make the wedges itself, as the ratio of base to height is 10 to 1. You can ask a wood working shop to create that for you, as it needs special machinery to cut such a low angle. +
 
  If you want to use a aluminum bracket to have a robuster field, now is the time to do it. Put the brackets under the base and use a small piece of wood with the same thickness of your walls as the guide. screw the brackets to the base board and the wedges. We only recommend using the brackets if you are going to assemble and deassemble the field very often. Otherwise, you are not going to need such a structer at all.
 
