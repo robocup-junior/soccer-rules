@@ -327,7 +327,7 @@ the outer area, are 600 cm by 400 cm. The playing area is divided in sides for
 each SuperTeam by a black line.
 
 The floor near the exterior wall includes a wedge, which is an incline with a
-10 cm base and 2 +/- 1 cm rise for allowing the ball to roll back into play
+10 cm base and 2 cm ±10% rise for allowing the ball to roll back into play
 when it leaves the playing field. Note that the goal should not contain the
 wedge.
 
